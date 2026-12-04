@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags -->
+  <title>Rayan Zaib — Founder, Developer & Digital Creator</title>
+  <meta name="title" content="Rayan Zaib — Founder, Developer & Digital Creator" />
+  <meta name="description" content="Portfolio of Rayan Zaib — Founder, Developer, AI Builder, and Digital Creator based in Karachi, Pakistan. Building digital products, Shopify eCommerce experiences, and educational technology under ARVÉN." />
+  <meta name="keywords" content="Rayan Zaib, ARVÉN, Founder, Frontend Developer, AI Builder, Shopify Expert, MedMaster AI, NEXOS, Karachi Pakistan" />
+  <meta name="author" content="Rayan Zaib" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rayanzaib.vercel.app/" />
+  <meta property="og:title" content="Rayan Zaib — Founder, Developer & Digital Creator" />
+  <meta property="og:description" content="Building digital products, web applications, educational platforms, and technology-driven experiences under ARVÉN." />
+  <meta property="og:image" content="https://rayanzaib.vercel.app/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://rayanzaib.vercel.app/" />
+  <meta property="twitter:title" content="Rayan Zaib — Founder, Developer & Digital Creator" />
+  <meta property="twitter:description" content="Building digital products, web applications, educational platforms, and technology-driven experiences under ARVÉN." />
+  <meta property="twitter:image" content="https://rayanzaib.vercel.app/og-image.jpg" />
+
+  <!-- Fonts: Bebas Neue for display editorial headers, Plus Jakarta Sans for crisp modernist typography, Caveat for personal script mark -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================
+       OBSIDIAN & SILVER DESIGN SYSTEM (MONOCHROME)
+       Strict Monochrome Palette: Black, Charcoal, Silver, Platinum, White, Grayscale
+       ========================================= */
+    :root {
+      /* Dark Mode (Default: Obsidian & Silver) */
+      --bg: #09090b;
+      --bg-secondary: #111114;
+      --card-bg: rgba(18, 18, 22, 0.76);
+      --card-bg-solid: #131317;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --card-border-hover: rgba(255, 255, 255, 0.22);
+      --card-border-glow: rgba(255, 255, 255, 0.12);
+      
+      --silver-bright: #ffffff;
+      --silver-main: #e2e2e8;
+      --silver-muted: #a1a1aa;
+      --silver-dim: #71717a;
+      --silver-faint: rgba(255, 255, 255, 0.04);
+      --silver-pill-bg: rgba(255, 255, 255, 0.05);
+
+      --giant-title-color: rgba(255, 255, 255, 0.14);
+      --giant-title-shadow: 0 0 60px rgba(255, 255, 255, 0.04);
+      
+      --canvas-opacity: 0.78;
+      --canvas-filter: grayscale(100%) contrast(1.1) brightness(0.85);
+      --overlay-gradient: radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.03) 0%, rgba(9, 9, 11, 0.6) 65%, rgba(9, 9, 11, 0.98) 100%);
+      
+      --nav-bg: rgba(14, 14, 17, 0.82);
+      --status-dot: #ffffff;
+      --status-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+      --container-max: 1200px;
+      --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    [data-theme="light"] {
+      /* Light Mode (Platinum & Slate Monochrome) */
+      --bg: #f5f5f7;
+      --bg-secondary: #ebebed;
+      --card-bg: rgba(255, 255, 255, 0.82);
+      --card-bg-solid: #ffffff;
+      --card-border: rgba(0, 0, 0, 0.08);
+      --card-border-hover: rgba(0, 0, 0, 0.24);
+      --card-border-glow: rgba(0, 0, 0, 0.1);
+      
+      --silver-bright: #09090b;
+      --silver-main: #18181b;
+      --silver-muted: #52525b;
+      --silver-dim: #71717a;
+      --silver-faint: rgba(0, 0, 0, 0.03);
+      --silver-pill-bg: rgba(0, 0, 0, 0.04);
+
+      --giant-title-color: rgba(0, 0, 0, 0.07);
+      --giant-title-shadow: none;
+      
+      --canvas-opacity: 0.3;
+      --canvas-filter: grayscale(100%) contrast(1.1) brightness(1.2);
+      --overlay-gradient: radial-gradient(circle at 50% 30%, rgba(0, 0, 0, 0.01) 0%, rgba(245, 245, 247, 0.7) 65%, rgba(245, 245, 247, 0.98) 100%);
+      
+      --nav-bg: rgba(245, 245, 247, 0.88);
+      --status-dot: #18181b;
+      --status-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--silver-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Fixed Background Canvas Viewport for Frame Animation */
+    #canvas-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    #animationCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      opacity: var(--canvas-opacity);
+      filter: var(--canvas-filter);
+      transition: filter 0.35s ease, opacity 0.35s ease;
+    }
+
+    .canvas-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--overlay-gradient);
+      pointer-events: none;
+      transition: background 0.35s ease;
+    }
+
+    /* Preloader Status Pill */
+    .loader {
+      position: fixed;
+      bottom: 24px;
+      right: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--silver-muted);
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      z-index: 100;
+    }
+    .loader.hidden {
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+    }
+    .loader-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--silver-bright);
+      box-shadow: 0 0 8px var(--silver-bright);
+      animation: pulseDot 1.4s infinite ease-in-out;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(0.8); opacity: 0.4; }
+      50% { transform: scale(1.3); opacity: 1; }
+    }
+
+    /* Main Content Wrapper */
+    .content-wrapper {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Sticky Navbar */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: var(--nav-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--card-border);
+      z-index: 90;
+      transition: all 0.3s;
+    }
+    .nav-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.08em;
+      color: var(--silver-bright);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-logo span {
+      font-size: 11px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--silver-dim);
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+    .nav-link {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver-muted);
+      text-decoration: none;
+      transition: color 0.25s;
+    }
+    .nav-link:hover {
+      color: var(--silver-bright);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Theme Toggle Button */
+    .theme-toggle-btn {
+      background: var(--silver-pill-bg);
+      border: 1px solid var(--card-border);
+      color: var(--silver-bright);
+      padding: 8px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s;
+      width: 36px;
+      height: 36px;
+    }
+    .theme-toggle-btn:hover {
+      border-color: var(--card-border-hover);
+      transform: scale(1.05);
+    }
+    .theme-toggle-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* =========================================
+       HERO SECTION
+       ========================================= */
+    .hero-section {
+      min-height: calc(100vh - 65px);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 32px 0 60px;
+    }
+
+    /* Giant Background Title */
+    .giant-title-container {
+      position: absolute;
+      top: 6%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      text-align: center;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .giant-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(80px, 18vw, 240px);
+      letter-spacing: 0.08em;
+      color: var(--giant-title-color);
+      line-height: 0.85;
+      text-transform: uppercase;
+      user-select: none;
+      text-shadow: var(--giant-title-shadow);
+      transition: color 0.35s;
+    }
+
+    /* Top Bar Status Row */
+    .hero-top-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding-bottom: 20px;
+    }
+    .hero-top-left {
+      color: var(--silver-bright);
+      line-height: 1.4;
+    }
+    .hero-top-left span {
+      display: block;
+      color: var(--silver-dim);
+      font-weight: 600;
+      font-size: 10px;
+      margin-top: 2px;
+    }
+    .hero-top-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--silver-muted);
+    }
+    .status-indicator {
+      width: 7px;
+      height: 7px;
+      background: var(--status-dot);
+      border-radius: 50%;
+      box-shadow: var(--status-shadow);
+    }
+
+    /* Hero Main Grid */
+    .hero-main-grid {
+      display: grid;
+      grid-template-columns: 1.1fr auto 0.9fr;
+      align-items: center;
+      margin-top: 30px;
+      gap: 36px;
+      position: relative;
+    }
+
+    /* Left Column */
+    .hero-bio-left {
+      max-width: 380px;
+    }
+    .script-greeting {
+      font-family: 'Caveat', cursive;
+      font-size: 32px;
+      color: var(--silver-muted);
+      letter-spacing: 0.02em;
+      margin-bottom: 2px;
+      display: block;
+    }
+    .hero-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(54px, 6.5vw, 84px);
+      letter-spacing: 0.03em;
+      line-height: 0.92;
+      color: var(--silver-bright);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .hero-role-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      color: var(--silver-bright);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      border-left: 2px solid var(--silver-bright);
+      padding-left: 10px;
+    }
+    .hero-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--silver-muted);
+      margin-bottom: 24px;
+    }
+    .hero-location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+    }
+    .hero-location-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* Center Quote Pill */
+    .hero-quote-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--card-border);
+      padding: 14px 20px;
+      border-radius: 999px;
+      max-width: 240px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+    .hero-quote-badge .sparkle {
+      color: var(--silver-bright);
+      font-size: 16px;
+      line-height: 1;
+    }
+    .hero-quote-badge p {
+      font-size: 11px;
+      color: var(--silver-muted);
+      line-height: 1.4;
+      font-weight: 500;
+    }
+
+    /* Right Identity Pills / Highlights */
+    .hero-stats-right {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-self: end;
+      text-align: left;
+    }
+    .stat-item {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      border-left: 1px solid var(--card-border);
+      padding-left: 16px;
+    }
+    .stat-number {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 40px;
+      line-height: 1;
+      color: var(--silver-bright);
+      letter-spacing: 0.04em;
+      min-width: 50px;
+    }
+    .stat-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      line-height: 1.35;
+    }
+
+    /* =========================================
+       SECTION GENERAL STYLING
+       ========================================= */
+    section {
+      padding: 85px 0;
+      position: relative;
+    }
+
+    .section-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 18px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-subtitle-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--silver-dim);
+      text-transform: uppercase;
+    }
+
+    /* =========================================
+       ABOUT SECTION
+       ========================================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+    }
+    .about-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 38px 34px;
+    }
+    .about-lead {
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--silver-bright);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+    .about-p {
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--silver-muted);
+      margin-bottom: 18px;
+    }
+    .about-p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* About Sidebar Card */
+    .about-sidebar-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 34px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .about-sidebar-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .positioning-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .positioning-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--silver-muted);
+      line-height: 1.5;
+    }
+    .positioning-point svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      stroke: var(--silver-bright);
+      stroke-width: 2;
+      margin-top: 2px;
+    }
+    .arven-parent-callout {
+      background: var(--silver-faint);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .arven-parent-callout h5 {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+      margin-bottom: 4px;
+    }
+    .arven-parent-callout p {
+      font-size: 11.5px;
+      color: var(--silver-dim);
+      line-height: 1.45;
+    }
+
+    /* =========================================
+       SKILLS & EXPERTISE SECTION
+       ========================================= */
+    .skills-category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .skill-cat-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px 22px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .skill-cat-card:hover {
+      border-color: var(--card-border-hover);
+      transform: translateY(-4px);
+    }
+    .skill-cat-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .skill-cat-header svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--silver-bright);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .skill-cat-header h4 {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+    }
+    .skills-pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .skill-pill {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--silver-muted);
+      background: var(--silver-pill-bg);
+      border: 1px solid var(--card-border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: all 0.2s;
+    }
+    .skill-pill:hover {
+      color: var(--silver-bright);
+      border-color: var(--card-border-hover);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* =========================================
+       PROJECTS & VENTURES SECTION
+       ========================================= */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .project-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.35s var(--transition-smooth), border-color 0.35s, box-shadow 0.35s;
+      position: relative;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--card-border-hover);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    }
+    .project-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+    .project-idx {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      color: var(--silver-bright);
+      line-height: 1;
+    }
+    .status-badge {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid;
+    }
+    .status-live {
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .status-demo {
+      color: var(--silver-muted);
+      border-color: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .status-dev {
+      color: var(--silver-dim);
+      border-color: rgba(255, 255, 255, 0.1);
+      background: transparent;
+    }
+    .status-service {
+      color: var(--silver-bright);
+      border-color: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .project-category {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      margin-bottom: 6px;
+    }
+    .project-name {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--silver-bright);
+      margin-bottom: 12px;
+    }
+    .project-desc {
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--silver-muted);
+      margin-bottom: 22px;
+      flex-grow: 1;
+    }
+    .project-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--card-border);
+    }
+    .project-link-btn {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.25s, color 0.25s;
+    }
+    .project-link-btn:hover {
+      transform: translateX(4px);
+    }
+    .project-unreleased-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+    }
+
+    /* =========================================
+       JOURNEY / EXPERIENCE SECTION
+       ========================================= */
+    .journey-timeline {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .journey-node {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .journey-step-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      color: var(--silver-dim);
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+    .journey-node h4 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+      margin-bottom: 10px;
+    }
+    .journey-node p {
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--silver-muted);
+    }
+
+    /* =========================================
+       CONTACT SECTION
+       ========================================= */
+    .contact-container-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 46px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+    }
+    .contact-info-col h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(38px, 4.2vw, 54px);
+      line-height: 0.95;
+      letter-spacing: 0.04em;
+      color: var(--silver-bright);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .contact-info-col p {
+      font-size: 13px;
+      color: var(--silver-muted);
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+    .contact-link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .contact-link-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--silver-main);
+      font-size: 13px;
+      transition: all 0.25s;
+    }
+    .contact-link-item:hover {
+      color: var(--silver-bright);
+      transform: translateX(4px);
+    }
+    .contact-icon-pill {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--silver-pill-bg);
+      border: 1px solid var(--card-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--silver-bright);
+      flex-shrink: 0;
+      transition: all 0.25s;
+    }
+    .contact-link-item:hover .contact-icon-pill {
+      border-color: var(--card-border-hover);
+      background: rgba(255, 255, 255, 0.12);
+    }
+    .contact-icon-pill svg {
+      width: 15px;
+      height: 15px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-bright);
+    }
+    .form-control {
+      width: 100%;
+      background: var(--silver-faint);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: var(--silver-bright);
+      font-family: inherit;
+      font-size: 13px;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--card-border-hover);
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.08);
+    }
+    textarea.form-control {
+      resize: vertical;
+      min-height: 110px;
+    }
+    .submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      background: var(--silver-bright);
+      color: var(--bg);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border: 1px solid var(--silver-bright);
+      cursor: pointer;
+      transition: all 0.25s;
+      margin-top: 6px;
+    }
+    .submit-btn:hover {
+      background: transparent;
+      color: var(--silver-bright);
+    }
+    .submit-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .form-state-banner {
+      font-size: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      line-height: 1.45;
+      display: none;
+    }
+    .form-state-banner.active {
+      display: block;
+    }
+    .form-state-info {
+      background: var(--silver-faint);
+      border: 1px solid var(--card-border);
+      color: var(--silver-muted);
+    }
+    .form-state-error {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--card-border);
+      color: #fff;
+    }
+
+    /* =========================================
+       PREMIUM FOOTER
+       ========================================= */
+    .site-footer {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--card-border);
+      padding: 60px 0 35px;
+      margin-top: 40px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
+      gap: 36px;
+      margin-bottom: 48px;
+    }
+    .footer-col h4 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+      color: #ffffff;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      text-shadow: 0 0 16px rgba(255, 255, 255, 0.25);
+    }
+    [data-theme="light"] .footer-col h4 {
+      color: #000000;
+      text-shadow: none;
+    }
+    .footer-tagline {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-bottom: 14px;
+      opacity: 0.9;
+    }
+    .footer-bio {
+      font-size: 13.5px;
+      color: var(--silver-main);
+      line-height: 1.65;
+      max-width: 310px;
+      opacity: 0.88;
+    }
+    .footer-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-nav-list a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--silver-main);
+      text-decoration: none;
+      transition: color 0.25s, transform 0.25s;
+      display: inline-block;
+      opacity: 0.85;
+    }
+    .footer-nav-list a:hover {
+      color: var(--silver-bright);
+      opacity: 1;
+      transform: translateX(4px);
+    }
+    .footer-unlinked-item {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--silver-muted);
+      opacity: 0.75;
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 26px;
+      border-top: 1px solid var(--card-border);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--silver-main);
+      opacity: 0.9;
+    }
+    .footer-bottom strong {
+      color: var(--silver-bright);
+      font-weight: 700;
+    }
+    .back-to-top-btn {
+      background: var(--silver-pill-bg);
+      border: 1px solid var(--card-border);
+      color: var(--silver-bright);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s;
+    }
+    .back-to-top-btn:hover {
+      color: var(--silver-bright);
+      border-color: var(--card-border-hover);
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* =========================================
+       RESPONSIVE ADJUSTMENTS
+       ========================================= */
+    @media (max-width: 1024px) {
+      .skills-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .journey-timeline {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-container-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-main-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .hero-stats-right {
+        justify-self: start;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .skills-category-grid {
+        grid-template-columns: 1fr;
+      }
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+      }
+      .nav-links {
+        display: none; /* Clean mobile view */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FIXED BACKGROUND SCROLL CANVAS -->
+  <div id="canvas-container">
+    <canvas id="animationCanvas"></canvas>
+    <div class="canvas-overlay"></div>
+  </div>
+
+  <!-- PRELOADER PROGRESS PILL -->
+  <div class="loader" id="loader">
+    <div class="loader-dot"></div>
+    <span id="loadText">Loading Engine 0%</span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        RAYAN ZAIB
+        <span>ARVÉN</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Dark and Light Mode">
+          <svg id="themeIconSun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENT LAYER -->
+  <div class="content-wrapper">
+    <div class="container">
+
+      <!-- ================= HERO SECTION ================= -->
+      <section class="hero-section" id="home">
+        <!-- Giant background title behind portrait -->
+        <div class="giant-title-container">
+          <h1 class="giant-title">RAYAN ZAIB</h1>
+        </div>
+
+        <!-- Top Header Status -->
+        <div class="hero-top-status">
+          <div class="hero-top-left">
+            Founder & AI Builder
+            <span>Product & Frontend Architecture</span>
+          </div>
+          <div class="hero-top-right">
+            <span class="status-indicator"></span>
+            Karachi, Pakistan
+          </div>
+        </div>
+
+        <!-- Center Details Grid -->
+        <div class="hero-main-grid">
+          <!-- Bio / Title -->
+          <div class="hero-bio-left">
+            <span class="script-greeting">Hello, I'm</span>
+            <h2 class="hero-name">Rayan<br>Zaib</h2>
+            <div class="hero-role-title">Founder &middot; Developer &middot; AI Builder &middot; Digital Creator</div>
+            <p class="hero-desc">
+              I build digital products, websites, educational platforms, and technology-driven experiences. I combine entrepreneurship, frontend development, eCommerce, and AI-assisted product building to turn ideas into practical digital solutions.
+            </p>
+            <div class="hero-location-badge">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z"/></svg>
+              Karachi, Pakistan &middot; Operating Globally
+            </div>
+          </div>
+
+          <!-- Mid Floating Quote Badge -->
+          <div class="hero-quote-badge">
+            <span class="sparkle">&#10022;</span>
+            <p>Turning ideas into practical digital solutions through technology and code.</p>
+          </div>
+
+          <!-- Stats / Identity Pills -->
+          <div class="hero-stats-right">
+            <div class="stat-item">
+              <span class="stat-number">ARVÉN</span>
+              <span class="stat-label">Parent Company<br>& Ventures</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Shopify</span>
+              <span class="stat-label">Store Architecture<br>& Liquid</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">AI</span>
+              <span class="stat-label">Educational &<br>Product Tools</span>
+            </div>
+          </div>
+        </div>
+
+        <div></div>
+      </section>
+
+      <!-- ================= ABOUT SECTION ================= -->
+      <section id="about">
+        <div class="section-header-row">
+          <div class="section-title">About Me</div>
+          <span class="section-subtitle-tag">Identity &middot; Journey &middot; Vision</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <p class="about-lead">
+              I am Rayan Zaib, an entrepreneur, frontend developer, AI builder, and digital creator based in Karachi, Pakistan.
+            </p>
+            <p class="about-p">
+              My entrepreneurial journey began with an innate curiosity about how technology shapes modern businesses. Rather than just observing digital platforms, I committed myself to understanding how they are engineered from the ground up—from user interfaces and interactive layouts to store architectures and AI-assisted workflows.
+            </p>
+            <p class="about-p">
+              Over the years, I have built practical websites, bespoke eCommerce storefronts, and functional web applications. My work in the eCommerce domain centers around Shopify theme customization, Liquid development, storefront optimization, and seamless product management.
+            </p>
+            <p class="about-p">
+              As AI technology evolved, I directed significant focus toward AI-assisted product development and AI-powered educational platforms. Through ARVÉN, my parent company and umbrella brand for digital ventures, I bring ideas to life by prioritizing practical utility, refined aesthetics, and reliable digital architecture.
+            </p>
+          </div>
+
+          <div class="about-sidebar-card">
+            <div>
+              <div class="about-sidebar-title">Core Principles</div>
+              <ul class="positioning-points">
+                <li class="positioning-point">
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Practical Solutions:</strong> Every product must address a tangible need with straightforward usability.</span>
+                </li>
+                <li class="positioning-point">
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Monochrome Precision:</strong> Clean, distraction-free visual design focused on content and speed.</span>
+                </li>
+                <li class="positioning-point">
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Continuous Building:</strong> Constantly testing, refining, and iterating digital experiences.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="arven-parent-callout">
+              <h5>ARVÉN Holding</h5>
+              <p>The central parent company and venture studio managing digital products, educational technology initiatives, and emerging platforms.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS & EXPERTISE ================= -->
+      <section id="skills">
+        <div class="section-header-row">
+          <div class="section-title">Skills & Expertise</div>
+          <span class="section-subtitle-tag">Technical &middot; Strategic &middot; Product</span>
+        </div>
+
+        <div class="skills-category-grid">
+          <!-- 1. Frontend Development -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <h4>Frontend Development</h4>
+            </div>
+            <div class="skills-pill-wrap">
+              <span class="skill-pill">Frontend Development</span>
+              <span class="skill-pill">Responsive Web Design</span>
+              <span class="skill-pill">Website UI Implementation</span>
+              <span class="skill-pill">Web Application Development</span>
+              <span class="skill-pill">HTML5 & Modern CSS</span>
+              <span class="skill-pill">JavaScript & TypeScript</span>
+              <span class="skill-pill">Component Architecture</span>
+            </div>
+          </div>
+
+          <!-- 2. eCommerce & Shopify -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+              <h4>eCommerce & Shopify</h4>
+            </div>
+            <div class="skills-pill-wrap">
+              <span class="skill-pill">Shopify Store Development</span>
+              <span class="skill-pill">Shopify Theme Customization</span>
+              <span class="skill-pill">Shopify Liquid</span>
+              <span class="skill-pill">Product Management</span>
+              <span class="skill-pill">eCommerce Website Design</span>
+              <span class="skill-pill">Storefront Optimization</span>
+            </div>
+          </div>
+
+          <!-- 3. AI & Digital Products -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"></path><path d="M12 6v6l4 2"></path></svg>
+              <h4>AI & Digital Products</h4>
+            </div>
+            <div class="skills-pill-wrap">
+              <span class="skill-pill">AI-assisted Product Development</span>
+              <span class="skill-pill">AI-powered Learning Platforms</span>
+              <span class="skill-pill">AI Integration</span>
+              <span class="skill-pill">Product Planning</span>
+              <span class="skill-pill">Digital Product Architecture</span>
+            </div>
+          </div>
+
+          <!-- 4. Design & Digital Creation -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
+              <h4>Design & Digital Creation</h4>
+            </div>
+            <div class="skills-pill-wrap">
+              <span class="skill-pill">Responsive Interface Design</span>
+              <span class="skill-pill">Digital Branding</span>
+              <span class="skill-pill">Website Optimization</span>
+              <span class="skill-pill">Content Creation</span>
+              <span class="skill-pill">Visual Hierarchy</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS & VENTURES ================= -->
+      <section id="projects">
+        <div class="section-header-row">
+          <div class="section-title">Projects & Ventures</div>
+          <span class="section-subtitle-tag">Verified Digital Products & Platforms</span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. NEXOS -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">01</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+            <div class="project-category">Web OS & Cloud Workspace</div>
+            <h3 class="project-name">NEXOS</h3>
+            <p class="project-desc">
+              A browser-based operating-system-style web application designed to provide a desktop-like digital workspace directly through the browser.
+            </p>
+            <div class="project-footer">
+              <a href="https://nexos-v1.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Visit Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 2. SpaceView -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">02</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+            <div class="project-category">3D & Interactive Web</div>
+            <h3 class="project-name">SpaceView</h3>
+            <p class="project-desc">
+              An interactive astronomy and planetary exploration experience featuring 3D web technologies for visualizing celestial bodies.
+            </p>
+            <div class="project-footer">
+              <a href="https://spaceview-one.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Visit Project &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 3. ARVÉN Official -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">03</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+            <div class="project-category">Corporate & Venture Studio</div>
+            <h3 class="project-name">ARVÉN</h3>
+            <p class="project-desc">
+              My parent company and umbrella brand for digital ventures, products, and technology-driven initiatives.
+            </p>
+            <div class="project-footer">
+              <a href="https://arvenhq.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Visit Studio &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. MedMaster AI -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">04</span>
+              <span class="status-badge status-demo">Demo Available</span>
+            </div>
+            <div class="project-category">AI & Educational Technology</div>
+            <h3 class="project-name">MedMaster AI</h3>
+            <p class="project-desc">
+              An educational learning platform focused on medical and science concepts, with AI-assisted learning and practice features. Main product launch planned for January 1, 2027.
+            </p>
+            <div class="project-footer">
+              <a href="https://medmaster-demoversion.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Explore Demo &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Excel Learning Hub -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">05</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+            <div class="project-category">EdTech & Practical Skills</div>
+            <h3 class="project-name">Excel Learning Hub</h3>
+            <p class="project-desc">
+              An interactive educational platform designed to help learners master Microsoft Excel through structured lessons, formula guides, and practical exercises.
+            </p>
+            <div class="project-footer">
+              <a href="https://excel-learning-hub-omega.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Visit Platform &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 6. AO Spicy Grill -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">06</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+            <div class="project-category">Hospitality & Commerce</div>
+            <h3 class="project-name">AO Spicy Grill</h3>
+            <p class="project-desc">
+              A restaurant website project focused on presenting the restaurant's digital presence, menu offerings, and customer-facing information.
+            </p>
+            <div class="project-footer">
+              <a href="https://ao-spicy-grill.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                Visit Website &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- 7. Social Umbralea -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">07</span>
+              <span class="status-badge status-dev">In Development</span>
+            </div>
+            <div class="project-category">Digital Product / SaaS Concept</div>
+            <h3 class="project-name">Social Umbralea</h3>
+            <p class="project-desc">
+              A social media publishing platform built around the core concept: "One Upload. Everywhere." Unifying publishing, brand management, and content scheduling.
+            </p>
+            <div class="project-footer">
+              <span class="project-unreleased-label">Active Development &middot; Private</span>
+            </div>
+          </div>
+
+          <!-- 8. RAYVÉN -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">08</span>
+              <span class="status-badge status-dev">Venture</span>
+            </div>
+            <div class="project-category">Clothing & Streetwear Brand</div>
+            <h3 class="project-name">RAYVÉN</h3>
+            <p class="project-desc">
+              A separate clothing and streetwear brand focused on modern apparel and minimalist brand identity. A Product of ARVÉN.
+            </p>
+            <div class="project-footer">
+              <span class="project-unreleased-label">A Product of ARVÉN</span>
+            </div>
+          </div>
+
+          <!-- 9. Custom Shopify & E-Commerce Solutions -->
+          <div class="project-card">
+            <div class="project-top-row">
+              <span class="project-idx">09</span>
+              <span class="status-badge status-service">Service</span>
+            </div>
+            <div class="project-category">E-Commerce & Shopify Services</div>
+            <h3 class="project-name">Custom Shopify Solutions</h3>
+            <p class="project-desc">
+              Custom Shopify store development, Shopify Liquid customization, eCommerce website implementation, conversion landing pages, and storefront speed optimization.
+            </p>
+            <div class="project-footer">
+              <a href="#contact" class="project-link-btn">
+                Inquire Service &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= JOURNEY / EXPERIENCE ================= -->
+      <section id="journey">
+        <div class="section-header-row">
+          <div class="section-title">Entrepreneurial Journey</div>
+          <span class="section-subtitle-tag">Evolution &middot; Milestones &middot; Building</span>
+        </div>
+
+        <div class="journey-timeline">
+          <!-- Step 1 -->
+          <div class="journey-node">
+            <span class="journey-step-num">01 / FOUNDATION</span>
+            <h4>Learning Frontend Development</h4>
+            <p>
+              Explored fundamental web technologies, modern layout systems, responsive design principles, and component-based user interfaces to construct solid web experiences.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="journey-node">
+            <span class="journey-step-num">02 / ECOMMERCE</span>
+            <h4>Exploring Shopify & Commerce</h4>
+            <p>
+              Dove deeply into Shopify store architecture, Liquid template customization, storefront optimization, and designing high-converting eCommerce experiences.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="journey-node">
+            <span class="journey-step-num">03 / APPLICATION</span>
+            <h4>Building Practical Web Projects</h4>
+            <p>
+              Transitioned from static layouts to full interactive applications, creating desktop-like web OS interfaces, 3D interactive experiences, and commercial hospitality sites.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="journey-node">
+            <span class="journey-step-num">04 / EDTECH</span>
+            <h4>Educational Technology Products</h4>
+            <p>
+              Initiated educational learning hubs including Excel practical guides and conceptualized MedMaster AI to assist science learners through intelligent study features.
+            </p>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="journey-node">
+            <span class="journey-step-num">05 / PARENT BRAND</span>
+            <h4>Establishing ARVÉN</h4>
+            <p>
+              Structured ARVÉN as the central umbrella brand and venture studio to unify product development, ventures, SaaS concepts, and digital experiments.
+            </p>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="journey-node">
+            <span class="journey-step-num">06 / THE FUTURE</span>
+            <h4>Continuous Product Building</h4>
+            <p>
+              Active development of multi-channel publishing platforms, streetwear venture expansions, and upcoming platform launches planned for 2027.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT SECTION ================= -->
+      <section id="contact">
+        <div class="contact-container-card">
+          <!-- Left: Information & Links -->
+          <div class="contact-info-col">
+            <h2>Let's Build<br>Something Meaningful.</h2>
+            <p>
+              Have a project idea, collaboration opportunity, or business inquiry? I'd be glad to hear about it.
+            </p>
+
+            <div class="contact-link-list">
+              <!-- Name & Email -->
+              <a href="mailto:rayanzaib.support@gmail.com" class="contact-link-item">
+                <div class="contact-icon-pill">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <span style="display:block; font-size:10px; text-transform:uppercase; color:var(--silver-dim); font-weight:700;">Direct Email</span>
+                  <span>rayanzaib.support@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Portfolio URL -->
+              <a href="https://rayanzaib.vercel.app/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-pill">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                </div>
+                <div>
+                  <span style="display:block; font-size:10px; text-transform:uppercase; color:var(--silver-dim); font-weight:700;">Official Portfolio</span>
+                  <span>rayanzaib.vercel.app</span>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/rayanzaib/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-pill">
+                  <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div>
+                  <span style="display:block; font-size:10px; text-transform:uppercase; color:var(--silver-dim); font-weight:700;">LinkedIn Network</span>
+                  <span>linkedin.com/in/rayanzaib</span>
+                </div>
+              </a>
+
+              <!-- X / Twitter -->
+              <a href="https://x.com/rayanzaib12" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-pill">
+                  <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                </div>
+                <div>
+                  <span style="display:block; font-size:10px; text-transform:uppercase; color:var(--silver-dim); font-weight:700;">X (Twitter)</span>
+                  <span>@rayanzaib12</span>
+                </div>
+              </a>
+
+              <!-- ARVÉN HQ -->
+              <a href="https://arvenhq.vercel.app/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-pill">
+                  <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </div>
+                <div>
+                  <span style="display:block; font-size:10px; text-transform:uppercase; color:var(--silver-dim); font-weight:700;">Parent Company</span>
+                  <span>arvenhq.vercel.app</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Complete Contact Form Interface -->
+          <div class="contact-form-col">
+            <form id="portfolioContactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="Your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" name="emailAddress" class="form-control" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="Project inquiry or collaboration" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Tell me about your project, timeline, or requirements..." required></textarea>
+              </div>
+
+              <div id="formStatusBanner" class="form-state-banner"></div>
+
+              <button type="submit" id="submitBtn" class="submit-btn">
+                <span>Send Message</span>
+                <span class="btn-arrow">&rarr;</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- ================= PREMIUM FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Personal Brand -->
+        <div class="footer-col">
+          <h4>RAYAN ZAIB</h4>
+          <div class="footer-tagline">Founder &middot; Developer &middot; AI Builder &middot; Digital Creator</div>
+          <p class="footer-bio">
+            "Building digital experiences, developing useful products, and exploring new possibilities through technology."
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#journey">Ventures & Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Ventures -->
+        <div class="footer-col">
+          <h4>Ventures</h4>
+          <ul class="footer-nav-list">
+            <li><a href="https://arvenhq.vercel.app/" target="_blank" rel="noopener noreferrer">ARVÉN</a></li>
+            <li><a href="https://medmaster-demoversion.vercel.app/" target="_blank" rel="noopener noreferrer">MedMaster AI (Demo)</a></li>
+            <li><a href="https://nexos-v1.vercel.app/" target="_blank" rel="noopener noreferrer">NEXOS</a></li>
+            <li><a href="https://spaceview-one.vercel.app/" target="_blank" rel="noopener noreferrer">SpaceView</a></li>
+            <li><a href="https://excel-learning-hub-omega.vercel.app/" target="_blank" rel="noopener noreferrer">Excel Learning Hub</a></li>
+            <li><a href="https://ao-spicy-grill.vercel.app/" target="_blank" rel="noopener noreferrer">AO Spicy Grill</a></li>
+            <li><span class="footer-unlinked-item">Social Umbralea (In Development)</span></li>
+            <li><span class="footer-unlinked-item">RAYVÉN (Product of ARVÉN)</span></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Connect -->
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-nav-list">
+            <li><a href="https://www.linkedin.com/in/rayanzaib/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://x.com/rayanzaib12" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+            <li><a href="mailto:rayanzaib.support@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="currentYear"></span> Rayan Zaib. All rights reserved. &middot; <strong>A Product of ARVÉN.</strong>
+        </div>
+        <button class="back-to-top-btn" id="backToTopBtn" aria-label="Back to Top">
+          Back to Top &uarr;
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT: ENGINE, THEME, FORM, NAVIGATION ================= -->
+  <script>
+    (function () {
+      // 1. Dynamic Year
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+      // 2. Back to Top Smooth Scroll
+      const backToTopBtn = document.getElementById("backToTopBtn");
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // 3. Theme Toggle (Dark & Light Mode in Strict Monochrome)
+      const themeToggleBtn = document.getElementById("themeToggleBtn");
+      const htmlEl = document.documentElement;
+      
+      // Check saved preference or default to dark
+      const savedTheme = localStorage.getItem("portfolio_theme") || "dark";
+      htmlEl.setAttribute("data-theme", savedTheme);
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener("click", () => {
+          const current = htmlEl.getAttribute("data-theme");
+          const next = current === "dark" ? "light" : "dark";
+          htmlEl.setAttribute("data-theme", next);
+          localStorage.setItem("portfolio_theme", next);
+        });
+      }
+
+      // 4. Contact Form Interface Handling (Honest State & Mailto Fallback)
+      const contactForm = document.getElementById("portfolioContactForm");
+      const submitBtn = document.getElementById("submitBtn");
+      const banner = document.getElementById("formStatusBanner");
+
+      if (contactForm) {
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const name = document.getElementById("fullName").value.trim();
+          const email = document.getElementById("emailAddress").value.trim();
+          const subject = document.getElementById("subject").value.trim();
+          const message = document.getElementById("message").value.trim();
+
+          // Validation
+          if (!name || !email || !subject || !message) {
+            banner.className = "form-state-banner active form-state-error";
+            banner.textContent = "Please fill out all required fields before sending.";
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            banner.className = "form-state-banner active form-state-error";
+            banner.textContent = "Please provide a valid email address.";
+            return;
+          }
+
+          // Honest Submission Notice: No mock API or fake delivery claim
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Connecting...";
+
+          setTimeout(() => {
+            banner.className = "form-state-banner active form-state-info";
+            banner.innerHTML = `Form prepared. Opening your direct email client to send to <strong>rayanzaib.support@gmail.com</strong>.`;
+            
+            // Generate clean mailto link
+            const mailtoUri = `mailto:rayanzaib.support@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message)}`;
+            window.location.href = mailtoUri;
+
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Send Message";
+          }, 600);
+        });
+      }
+
+      // 5. Smooth Scroll Canvas Engine (96 Frames with Monochrome Filter)
+      const TOTAL_FRAMES = 96;
+      const canvas = document.getElementById("animationCanvas");
+      const ctx = canvas.getContext("2d", { alpha: false });
+      const loader = document.getElementById("loader");
+      const loadText = document.getElementById("loadText");
+
+      const images = [];
+      let loadedCount = 0;
+      let targetFrame = 0;
+      let currentFrame = 0;
+      let isFirstRenderDone = false;
+
+      function getFrameSrc(index) {
+        const padded = String(index).padStart(4, "0");
+        return `frames/frame_${padded}.jpg`;
+      }
+
+      function resizeCanvas() {
+        const dpr = window.devicePixelRatio || 1;
+        const width = window.innerWidth;
+        const height = window.innerHeight;
+
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.scale(dpr, dpr);
+
+        drawFrame(Math.round(currentFrame));
+      }
+
+      function drawFrame(frameIndex) {
+        const img = images[frameIndex];
+        if (!img || !img.complete || img.naturalWidth === 0) return;
+
+        const width = window.innerWidth;
+        const height = window.innerHeight;
+
+        const imgWidth = img.naturalWidth;
+        const imgHeight = img.naturalHeight;
+
+        const canvasAspect = width / height;
+        const imgAspect = imgWidth / imgHeight;
+
+        let drawW, drawH, drawX, drawY;
+
+        if (canvasAspect > imgAspect) {
+          drawW = width;
+          drawH = width / imgAspect;
+          drawX = 0;
+          drawY = (height - drawH) / 2;
+        } else {
+          drawH = height;
+          drawW = height * imgAspect;
+          drawX = (width - drawW) / 2;
+          drawY = 0;
+        }
+
+        ctx.drawImage(img, drawX, drawY, drawW, drawH);
+      }
+
+      function updateTargetFrame() {
+        const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+
+        if (maxScroll <= 0) return;
+
+        const progress = Math.max(0, Math.min(1, scrollY / maxScroll));
+        targetFrame = progress * (TOTAL_FRAMES - 1);
+      }
+
+      function renderLoop() {
+        // Linear Interpolation for frictionless visual sync with user scroll
+        currentFrame += (targetFrame - currentFrame) * 0.12;
+        drawFrame(Math.round(currentFrame));
+        requestAnimationFrame(renderLoop);
+      }
+
+      function preloadImages() {
+        for (let i = 0; i < TOTAL_FRAMES; i++) {
+          const img = new Image();
+          img.src = getFrameSrc(i);
+
+          img.onload = () => {
+            loadedCount++;
+            const pct = Math.round((loadedCount / TOTAL_FRAMES) * 100);
+            loadText.textContent = `Loading Engine ${pct}%`;
+
+            if (i === 0 && !isFirstRenderDone) {
+              drawFrame(0);
+              isFirstRenderDone = true;
+            }
+
+            if (loadedCount === TOTAL_FRAMES) {
+              setTimeout(() => {
+                loader.classList.add("hidden");
+              }, 300);
+            }
+          };
+
+          images.push(img);
+        }
+      }
+
+      window.addEventListener("scroll", updateTargetFrame, { passive: true });
+      window.addEventListener("resize", resizeCanvas);
+
+      resizeCanvas();
+      preloadImages();
+      updateTargetFrame();
+      renderLoop();
+    })();
+  </script>
+</body>
+</html>
