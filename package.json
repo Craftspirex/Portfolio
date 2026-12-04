@@ -1,0 +1,10 @@
+{
+  "name": "rayan-zaib-portfolio",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "vercel-build": "node scripts/build.mjs"
+  }
+}
